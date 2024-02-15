@@ -8,7 +8,8 @@ Here is my text.
 | text 11 | text 21 |
 | text 12 | text 22 |
 
-![An image of a bird](https://github.com/MCHbiz/technical_writing_test/tree/main/P1080915.jpeg)
+![An image of a bird](https://github.com/MCHbiz/technical_writing_test/blob/main/P1080915.jpeg?raw=true)
+
 
 ## Heading 2
 
